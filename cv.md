@@ -54,6 +54,7 @@ My job has changed dramatically since 2022, and even more so since 2025 with the
 
 ## Blog posts
 
+- Plugins Aren't Just Integrations Anymore — [Kestra blog](https://kestra.io/blogs/kestra-2-0-plugins) (September 2026)
 - Plugin Devtools: shell scripts our squad and our agents both run — [Kestra blog](https://kestra.io/blogs/plugin-devtools) - [Medium](https://medium.com/kestra-engineering/plugin-devtools-shell-scripts-our-squad-and-our-agents-both-run-e4f31bbb19df) (July 2026)
 - Context Engineering in Practice: Automating the Plugin SDLC at Kestra — [Kestra blog](https://kestra.io/blogs/context-engineering-plugins-squad) - [Medium](https://medium.com/kestra-engineering/context-engineering-in-practice-automating-the-plugin-sdlc-at-kestra-43c7724ba44b) (June 2026)
 - Kestra Plugins & AI Ecosystem — [Kestra blog](https://kestra.io/blogs/kestra-plugins-ai-ecosystem) - [Medium](https://medium.com/kestra-engineering/from-llm-providers-to-vector-databases-67fb359fadfc) (June 2026)

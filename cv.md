@@ -1,7 +1,7 @@
 ---
 layout: clean
 title: "François Delbrayelle — CV"
-description: "Staff Software Engineer. Lead Software Engineer at Kestra. 15+ years in Java, cloud-native architecture, and open-source. Grew Kestra plugin ecosystem from 600 to 2,000+ plugins (+233%, doubled in 9 months) in 16 months. 10,000+ GitHub contributions. GCP Professional Cloud Architect certified."
+description: "Staff Software Engineer. Lead Software Engineer at Kestra. 15+ years in Java, cloud-native architecture, and open-source. Grew Kestra plugin ecosystem from 600 to 2,000+ plugins (+233%, doubled in 9 months) in 16 months. 15,000+ GitHub contributions. GCP Professional Cloud Architect certified."
 lang: en
 permalink: /cv/
 ---
@@ -77,7 +77,7 @@ My job has changed dramatically since 2022, and even more so since 2025 with the
 
 ### Kestra — Lead Software Engineer
 **May 2025 – present | Remote**
-[kestra.io](https://kestra.io) — Open-source, agnostic, event-driven orchestrator for mission-critical workflows (AI, Data Engineering, Infrastructure). Squad of 3; close collaboration with Engineering, Product, Sales, Marketing/GTM, Customer Success, and Direction. 40+ enterprise customers, millions of workflows/month, [Kestra](https://github.com/kestra-io/kestra) ~30,000 GitHub stars.
+[kestra.io](https://kestra.io) — Open-source, agnostic, event-driven orchestrator for mission-critical workflows (AI, Data Engineering, Infrastructure). Squad of 3; close collaboration with Engineering, Product, Sales, Marketing/GTM, Customer Success, and Direction. 50+ customers, billions of workflows executed each year, [Kestra](https://github.com/kestra-io/kestra) 30,000+ GitHub stars.
 
 **Team:** Plugins & Ecosystem Squad
 
@@ -87,11 +87,10 @@ My job has changed dramatically since 2022, and even more so since 2025 with the
 
 *Plugins*
 
-- **Plugin Hub Growth:** Grew [plugin ecosystem from 600 to 2,000+](https://kestra.io/plugins) in 16 months (+233%, doubled in 9 months) across [200+ plugin repositories](https://github.com/orgs/kestra-io/repositories?q=plugin) (OSS & EE); [10,000+ GitHub contributions](https://github.com/search?q=author%3Afdelbrayelle+org%3Akestra-io&type=pullrequests) across the Kestra org; structured squad ownership, priorities, discovery and delivery
+- **Plugin Hub Growth:** Grew [plugin ecosystem from 600 to 2,000+](https://kestra.io/plugins) in 16 months (+233%, doubled in 9 months) across [300+ plugin repositories](https://github.com/orgs/kestra-io/repositories?q=plugin) (OSS & EE); [15,000+ GitHub contributions](https://github.com/search?q=author%3Afdelbrayelle+org%3Akestra-io&type=pullrequests) across the Kestra org; structured squad ownership, priorities, discovery and delivery
 - **Reliability at Scale:** Improved most used plugins (FS, Debezium, JDBC, Scripts, AWS, GCP, Azure, Serdes, Git, EE Git, EE Kubernetes, Docker, Terraform, Slack, AMQP, MinIO, [core plugins](https://kestra.io/plugins/core)…); reduced Kubernetes EE test suite from 2h15 to 15 min; re-enabled and added/fixed hundreds of tests across hundreds of plugins; introduced daily CI pipeline against kestra:develop
 - **Developer Experience & Release Velocity:** Built [plugins-devtools](https://github.com/kestra-io/plugins-devtools) to automate dev, testing, and releases; introduced continuous automated releases and automated versioning across 2,000+ plugins; contributed to [plugin developer guide](https://kestra.io/docs/plugin-developer-guide); dogfooding Kestra for plugin automation ([LinkedIn post](https://www.linkedin.com/posts/fdelbrayelle_kestra-opensource-dataengineering-activity-7447888978512498688-bfBr), [blog post](https://kestra.io/blogs/2026-04-27-how-kestra-ships-plugins))
 - **Architecture & Platform:** Designed Plugin Metadata & Releases API ([api.kestra.io](https://github.com/kestra-io/api.kestra.io)) & Versioned Plugin Docs architecture; drove performance improvements; shipped [NamespaceSync](https://github.com/kestra-io/plugin-git/pull/177) & [TenantSync](https://github.com/kestra-io/plugin-git/pull/180) for Git Sync (OSS & EE); covered EE features: [versioned plugins](https://kestra.io/docs/enterprise/instance/versioned-plugins), [secrets manager](https://kestra.io/docs/enterprise/governance/secrets-manager), [log shipper](https://kestra.io/docs/enterprise/governance/logshipper), [task runners](https://kestra.io/docs/task-runners), [storage](https://kestra.io/docs/concepts/storage); contributions to Kestra core — OSS: [Topology UI](https://github.com/kestra-io/kestra/pull/16795) (task runner YAML injection, remote components, modal slot), [CSRF token stabilization](https://github.com/kestra-io/kestra/pull/16894), [AI Copilot (Speech-to-Text)](https://github.com/kestra-io/kestra/pull/14174), [AI Copilot (MCP docs & blueprints)](https://github.com/kestra-io/kestra/pull/16104), [execution/trigger log purge](https://github.com/kestra-io/kestra/pull/14922); EE: [Plugin Release Notes modal](https://github.com/kestra-io/kestra-ee/pull/8085), [EE Registry PRIMARY-priority versioning](https://github.com/kestra-io/kestra-ee/pull/8463), [AdditionalPlugin subtypes (versioned IDs)](https://github.com/kestra-io/kestra-ee/pull/7927), [AI Copilot EE providers](https://github.com/kestra-io/kestra-ee/pull/7857), [searchInternalBlueprints source option](https://github.com/kestra-io/kestra-ee/pull/7139), [purge log options](https://github.com/kestra-io/kestra-ee/pull/6956)
-- **New Plugins:** Created from scratch: [Mistral](https://github.com/kestra-io/plugin-mistral/pull/1), [Deepseek](https://github.com/kestra-io/plugin-deepseek/pull/2), [Beam](https://github.com/kestra-io/plugin-beam/pull/5), [Bluesky](https://github.com/kestra-io/plugin-bluesky/pull/3), [VMware EE](https://kestra.io/blogs/control-vmware-with-kestra), SAP EE, 1Password (private repos), [AI](https://github.com/kestra-io/plugin-ai) (AIAgent observability — [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:share:7459842060225986560/)), and so much more
 
 *Ecosystem*
 
@@ -100,7 +99,7 @@ My job has changed dramatically since 2022, and even more so since 2025 with the
 *Scope & Impact*
 
 - **AI Enablement:** Led adoption of AI in engineering: scaffolded Context Engineering (skills & agents) squad factory on [Engineering AI Hub](https://github.com/kestra-io/engineering-ai-hub), [Agent Skills](https://github.com/kestra-io/agent-skills), co-authored AI Coding Agent Guidelines, and introduced remote MCP integrations for docs, plugins & blueprints ([blog post](https://kestra.io/blogs/2026-04-30-kestra-mcp-plugins-blueprints), [Kestra MCP: Live Documentation Access for AI Coding Agents](https://kestra.io/blogs/kestra-mcp-docs))
-- **Product:** Acted as technical product partner, aligning roadmap and priorities with Product; org-wide scope — main interface between plugin ecosystem and every team (Engineering, Sales, Customer Success, DevRel, Product); contributed to [docs](https://github.com/kestra-io/docs); [hundreds of issues handled](https://github.com/search?q=assignee%3Afdelbrayelle+org%3Akestra-io&type=issues) (Hacktoberfest, regular events, Pylon tickets)
+- **Product:** Squad Product Manager: own the roadmap and priorities, balancing customer requests, community feedback and strategic bets (AI, integrations); turn Sales, Customer Success and DevRel input into scoped, shippable work; single point of contact between the plugin ecosystem and every team (Engineering, Sales, Customer Success, DevRel); contributed to [docs](https://github.com/kestra-io/docs); [hundreds of issues handled](https://github.com/search?q=assignee%3Afdelbrayelle+org%3Akestra-io&type=issues) (Hacktoberfest, regular events, Pylon tickets)
 - **Leadership:** Structured team: priorities, dashboards, workload split, mentoring, onboarding docs; contributed to hiring 3 engineers (including 1 for the squad); built partnerships (Conapi GmbH, WeScale)
 - **Evangelism:** Conferences: DevLille 2025 & [DevLille 2026](https://devlille.fr/talk-page-136143e9-347b-4884-b21c-ef9cd6caab40/) (talk: Kestra, plugins & AI agents), [Big Data London 2025](https://bigdataldn.com), [Data Days Lille 2026](https://fdelbrayelle.github.io/meetups/datadayslille2026/en/); Webinar: [Building and Maintaining Kestra's 1700+ Plugins](https://www.youtube.com/watch?v=FLwFfCUU5XI); DevRel: contributed to videos (Python/Go/JS SDK, Gemini/Ollama/OpenAI/Salesforce/VMware plugins), blog posts ([VMware](https://kestra.io/blogs/control-vmware-with-kestra), [infrastructure plugins](https://kestra.io/blogs/infra-automation), [MCP for plugins & blueprints](https://kestra.io/blogs/2026-04-30-kestra-mcp-plugins-blueprints), [Kestra MCP: Live Documentation Access for AI Coding Agents](https://kestra.io/blogs/kestra-mcp-docs), [how Kestra ships plugins](https://kestra.io/blogs/2026-04-27-how-kestra-ships-plugins)), LinkedIn posts
 
@@ -276,7 +275,7 @@ Legacy mail-order/phone order management app (FORCE project). TMA: bug fixes and
 
 ## Open Source
 
-- Kestra plugins: [github.com/kestra-io](https://github.com/kestra-io) ([10,000+ contributions](https://github.com/search?q=author%3Afdelbrayelle+org%3Akestra-io&type=pullrequests))
+- Kestra plugins: [github.com/kestra-io](https://github.com/kestra-io) ([15,000+ contributions](https://github.com/search?q=author%3Afdelbrayelle+org%3Akestra-io&type=pullrequests))
 - JHipster Kafka module: [generator-jhipster-kafka](https://github.com/fdelbrayelle/generator-jhipster-kafka) (stream leader)
 - DevFest Lille 2022: CFP reviewer (no deliberation rights), community ambassador
 

@@ -282,4 +282,4 @@ Legacy mail-order/phone order management app (FORCE project). TMA: bug fixes and
 
 ---
 
-*Last updated: April 2026*
+*Last updated: December 2026*

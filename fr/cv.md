@@ -282,4 +282,4 @@ Application de gestion des commandes courrier et téléphone (projet FORCE). TMA
 
 ---
 
-*Dernière mise à jour : avril 2026*
+*Dernière mise à jour : décembre 2026*

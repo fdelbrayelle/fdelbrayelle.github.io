@@ -12,6 +12,13 @@ English pair: `_config.yml` + `cv.md`. French pair: `_data/fr_site.yml` + `fr/cv
 Same fact (e.g. plugin count, contribution count, job stat, personality type)
 appears in all 4 — update every occurrence, not just the one you found first.
 
+## "Last updated" footers
+
+`cv.md` (`*Last updated: <Month> <Year>*`) and `fr/cv.md`
+(`*Dernière mise à jour : <mois> <année>*`) end with a manual date footer.
+Bump both to the current month whenever CV content changes, and verify against
+today's date — don't assume the existing value is current.
+
 ## Local dev
 
 ```bash

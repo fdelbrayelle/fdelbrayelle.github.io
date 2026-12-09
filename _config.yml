@@ -67,15 +67,13 @@ about_content: | # this will include new lines to allow paragraphs
 
   I strongly identify with the notion of <a title="From architect to Meta-architect: a necessary evolution (Rémi Cocula @ Devoxx 2019)" href="https://www.youtube.com/watch?v=sEK68arLUq0" target="_blank" rel="noreferrer noopener">"meta-architect"</a> and I constantly question my knowledge: "You know everything when you know that you know nothing" as Socrates said. I do <strong>technology watch</strong> almost daily, trying to keep up with new developments, test certain frameworks and attend <em>meetups</em> <a title="Notes taken at meetups" href="https://francois-delbrayelle.fr/meetups" target="_blank" rel="noreferrer noopener">(see my notes)</a>. I am constantly searching for balance, an <em><a title="Reason for being in Japanese" href="https://en.wikipedia.org/wiki/Ikigai" target="_blank" rel="noreferrer noopener">ikigai</a></em>. It is important to me to participate in projects that are useful to the general interest.
 
-  I am looking to deepen my skills particularly in <mark>architecture</mark> and <mark>DDD</mark> but also in the <mark>Kotlin</mark>, <mark>Go</mark> and <mark>Rust</mark> languages. I also want to expand my expertise on <em>cloud providers</em> (particularly <mark>GCP</mark> and <mark>AWS</mark> but also on French providers such as <mark>Clever Cloud</mark>). Finally, I remain curious about topics that will be pillars in the near future: <mark>blockchain</mark>, <mark>machine learning</mark>, <mark>deep learning</mark>, <mark>edge computing</mark> and <mark>IoT</mark>.
-
   <strong>Certifications I have obtained:</strong>
 
   - [Kestra Fundamentals](https://academy.kestra.io/) ([Certificate](Kestra%20Fundamentals-certificate.pdf)) *(May 10, 2026)*
   - [GCP Professional Cloud Architect](https://cloud.google.com/certification/cloud-architect) ([Badge](https://www.credly.com/badges/a4bb8f42-ed80-44be-9e22-415ba7043651/public_url)) *(expired May 18, 2024)*
   - [GCP Associate Cloud Engineer](https://cloud.google.com/certification/cloud-engineer) ([Badge](https://www.credly.com/badges/9c23295a-8d64-4c7d-bdb2-5be856b35893/public_url)) *(expired Dec 15, 2024)*
 
-  <p style="text-align: center;">
+  <p style="display: flex; justify-content: center; gap: 4rem;">
     <img src="images/gcp-associate-cloud-engineer.png" alt="Associate Cloud Engineer" style="width: 220px" />
     <img src="images/gcp-professional-cloud-architect.png" alt="Professional Cloud Architect" style="width: 220px" />
   </p>
